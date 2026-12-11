@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wakasafe.voddic.com.ng/sitemap_index.xml
